@@ -11,8 +11,14 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }: { children: any }) {
+  // ColorSchemeScript can update the root color scheme before React hydrates.
   return (
-    <html lang="en" style={{ scrollBehavior: "smooth" }}>
+    <html
+      lang="en"
+      data-mantine-color-scheme="light"
+      suppressHydrationWarning
+      style={{ scrollBehavior: "smooth" }}
+    >
       <head>
         <ColorSchemeScript />
         <link rel="shortcut icon" href="/favicon.svg" />
