@@ -48,9 +48,9 @@ const HomeSection: React.FC = function () {
         tt="none"
         leftSection={<IconRosetteDiscountCheck size={18} />}
         className={classes.chip}
-        onClick={(e) => handleCertificationChipClick(e, 'Claude Certified Associate - Foundations')}
+        onClick={(e) => handleCertificationChipClick(e, 'Technology Architect Associate')}
       >
-        Claude Certified Associate - Foundations
+        Technology Architect Associate
       </Badge>
       <Badge
         variant="light"
@@ -84,9 +84,9 @@ const HomeSection: React.FC = function () {
         tt="none"
         leftSection={<IconRosetteDiscountCheck size={18} />}
         className={classes.chip}
-        onClick={(e) => handleCertificationChipClick(e, 'Technology Architect Associate')}
+        onClick={(e) => handleCertificationChipClick(e, 'Claude Certified Associate - Foundations')}
       >
-        Technology Architect Associate
+        Claude Certified Associate - Foundations
       </Badge>
       <Group gap="1em">
         <Anchor href="mailto:work@kennethsumang.com" target="_blank" aria-label="Email">
