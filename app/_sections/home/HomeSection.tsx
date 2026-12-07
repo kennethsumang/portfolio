@@ -2,7 +2,6 @@
 
 import { Button, Stack, Title, Text, Group, Anchor, Badge } from "@mantine/core";
 import { IconMail, IconRosetteDiscountCheck, IconBrandGithub, IconBrandLinkedin } from "@tabler/icons-react";
-import Image from "next/image";
 import React from "react";
 import classes from "./HomeSection.module.css";
 
@@ -11,6 +10,9 @@ const HomeSection: React.FC = function () {
   function handleCertificationChipClick(e: React.MouseEvent<HTMLDivElement, MouseEvent>, certification: string) {
     e.preventDefault();
     switch (certification) {
+      case 'Claude Certified Developer - Foundations':
+        window.open('https://www.credly.com/badges/fd8ddc34-f24d-4f11-90ca-ba0b290248e3/linked_in', '_blank');
+        break;
       case 'Claude Certified Associate - Foundations':
         window.open('https://www.credly.com/badges/4ff4760e-e9d0-4860-8072-e8e162f8f05c/linked_in_profile', '_blank');
         break;
@@ -49,6 +51,24 @@ const HomeSection: React.FC = function () {
         onClick={(e) => handleCertificationChipClick(e, 'Claude Certified Associate - Foundations')}
       >
         Claude Certified Associate - Foundations
+      </Badge>
+      <Badge
+        variant="light"
+        color="blue"
+        c="blue.9"
+        size="md"
+        radius="xl"
+        fw={500}
+        fz="sm"
+        h="auto"
+        px="14"
+        py="6"
+        tt="none"
+        leftSection={<IconRosetteDiscountCheck size={18} />}
+        className={classes.chip}
+        onClick={(e) => handleCertificationChipClick(e, 'Claude Certified Developer - Foundations')}
+      >
+        Claude Certified Developer - Foundations
       </Badge>
       <Badge
         variant="light"

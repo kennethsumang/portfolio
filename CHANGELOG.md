@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.4] - 2026-12-07
+### Changed
+- Updated resume to show new CCDV-F certification
+- Add CCDV-F chip
+
 ## [1.1.3] - 2026-11-28
 ### Changed
 - Updated History section to match resume.
